@@ -1,0 +1,14 @@
+{
+    "max_voice_sec": {
+        "description": "QQ 语音单段最大长度（秒），仅 enable_segmentation=true 时生效",
+        "type": "int",
+        "default": 55,
+        "hint": "普通 QQ 60s 上限，建议 55s 留余量。QQ VIP 用户可关分段"
+    },
+    "enable_segmentation": {
+        "description": "是否启用音频分段（> max_voice_sec 自动切分）",
+        "type": "bool",
+        "default": false,
+        "hint": "false=整首直发（QQ VIP 5min）。true=超长音频自动切分"
+    }
+}

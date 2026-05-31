@@ -1,0 +1,8 @@
+name: astrbot_plugin_voice_library
+desc: 语音库插件 - LLM Tool 模式。主 LLM 通过 sing_local_song / list_local_songs 工具自主决策播歌
+help: |
+ 工具: sing_local_song(歌名) 播歌 / list_local_songs() 查歌单
+ 命令: /唱 <歌名> 直接播 / /声音列表 / /上传音频 <URL> / /删除声音 <歌名>
+ /播放 <歌名> 在线搜索（预留）
+version: v2.0.0
+author: mikcslu

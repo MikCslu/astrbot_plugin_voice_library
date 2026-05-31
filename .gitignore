@@ -1,0 +1,4 @@
+audio_files/
+__pycache__/
+*.pyc
+.segs_*/
